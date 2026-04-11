@@ -1,0 +1,244 @@
+:root {
+  color-scheme: light;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(226, 120, 38, 0.18), transparent 28%),
+    radial-gradient(circle at right, rgba(20, 121, 108, 0.14), transparent 24%),
+    #f4efe5;
+  color: #112018;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+code,
+pre {
+  font-family: "IBM Plex Mono", "SFMono-Regular", monospace;
+}
+
+.shell {
+  width: min(1120px, calc(100vw - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+}
+
+.hero {
+  padding: 2rem 0 2.5rem;
+}
+
+.hero h1,
+.panel h1,
+.panel h2,
+.session-card h2 {
+  font-family: "Iowan Old Style", "Palatino Linotype", serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 6vw, 4.8rem);
+  line-height: 0.94;
+  max-width: 12ch;
+}
+
+.hero-copy {
+  max-width: 54rem;
+  margin: 1rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: rgba(17, 32, 24, 0.76);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: rgba(17, 32, 24, 0.62);
+  margin: 0 0 0.6rem;
+}
+
+.panel {
+  border: 1px solid rgba(17, 32, 24, 0.08);
+  border-radius: 24px;
+  background: rgba(255, 251, 245, 0.82);
+  box-shadow: 0 24px 48px rgba(17, 32, 24, 0.07);
+  backdrop-filter: blur(10px);
+  padding: 1.3rem;
+}
+
+.empty-state h2 {
+  margin-bottom: 0.6rem;
+}
+
+.session-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.session-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.session-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-pill--healthy {
+  background: rgba(46, 125, 50, 0.12);
+  color: #2e7d32;
+}
+
+.status-pill--looping {
+  background: rgba(204, 109, 0, 0.14);
+  color: #985400;
+}
+
+.status-pill--drifting {
+  background: rgba(18, 95, 166, 0.12);
+  color: #125fa6;
+}
+
+.status-pill--failing {
+  background: rgba(171, 34, 34, 0.12);
+  color: #ab2222;
+}
+
+.metric-line,
+.summary-line {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.summary-line {
+  color: rgba(17, 32, 24, 0.72);
+  min-height: 3rem;
+}
+
+.session-link,
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.detail-layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.stats-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.stats-strip div {
+  padding: 0.8rem;
+  border-radius: 18px;
+  background: rgba(17, 32, 24, 0.05);
+}
+
+.stats-strip__label {
+  display: block;
+  font-size: 0.8rem;
+  color: rgba(17, 32, 24, 0.62);
+  margin-bottom: 0.25rem;
+}
+
+.issue-list,
+.insight-list,
+.timeline {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.issue-card,
+.timeline-event {
+  border-radius: 20px;
+  background: rgba(17, 32, 24, 0.04);
+  padding: 1rem;
+}
+
+.issue-card__header,
+.timeline-event__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.9rem;
+}
+
+.issue-type,
+.timeline-action {
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.issue-evidence {
+  color: rgba(17, 32, 24, 0.66);
+  margin-bottom: 0;
+}
+
+.timeline-event p,
+.timeline-event pre {
+  margin: 0;
+}
+
+.timeline-event pre {
+  margin-top: 0.6rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.back-link {
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 720px) {
+  .shell {
+    width: min(100vw - 1rem, 1120px);
+  }
+
+  .stats-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .session-card__header,
+  .timeline-event__header,
+  .issue-card__header {
+    flex-direction: column;
+  }
+}
