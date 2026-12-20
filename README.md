@@ -200,4 +200,3 @@ npm run build
 - No database or background worker yet. That keeps the project small, but limits durability and horizontal scale.
 - No authentication or multi-user concerns. This is focused on local agent debugging.
 - The heuristics are intentionally explainable. A richer production system could add embeddings or sequence models, but this version favors transparency and testability.
-# Sploink-Assignment
